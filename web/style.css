@@ -38,12 +38,6 @@ article p {
     text-align: justify;
 }
 
-@media (max-width: 500px) {
-    .example {
-        color: red;
-    }
-}
-
 @media (max-width: 800px) {
     .example {
         color: green;
@@ -55,5 +49,11 @@ article p {
 
     article {
         padding: 0.65rem;
+    }
+}
+
+@media (max-width: 500px) {
+    .example {
+        color: red;
     }
 }
