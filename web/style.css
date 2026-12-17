@@ -1,0 +1,59 @@
+.example {
+    margin: 0.5rem;
+    font-size: 1.85rem;
+    color: blue;
+}
+
+h1 {
+    margin: 0.5rem 0;
+    font-size: 4rem;
+    text-align: center;
+}
+
+main {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.25rem;
+}
+
+article {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 22.5rem;
+    padding: 1.25rem;
+    border: thin solid green;
+}
+
+.image {
+    width: 85%;
+    aspect-ratio: 1;
+    margin: 0 auto;
+    background: #956039;
+}
+
+article p {
+    margin: 1rem 0 0;
+    font: 0.85rem/1.6 Arial, sans-serif;
+    text-align: justify;
+}
+
+@media (max-width: 500px) {
+    .example {
+        color: red;
+    }
+}
+
+@media (max-width: 800px) {
+    .example {
+        color: green;
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+
+    article {
+        padding: 0.65rem;
+    }
+}
